@@ -10,7 +10,7 @@ It uses the [Google Photos Picker API](https://developers.google.com/photos/pick
 
 ## Requirements
 
-- Sanity Studio v5 or v6
+- Sanity Studio v6 or v7
 - A Google OAuth client ID that you create yourself (free, about 10 minutes; see [Google setup](#google-setup))
 
 ## Installation

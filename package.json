@@ -7,7 +7,8 @@
     "google-photos",
     "image",
     "sanity",
-    "sanity-plugin"
+    "sanity-plugin",
+    "sanity-studio-plugin"
   ],
   "license": "MIT",
   "author": "Hanna Alanizi <hannaalanizi@gmail.com>",
@@ -42,25 +43,25 @@
     "@sanity/ui": "^3.0.0 || ^4.0.0"
   },
   "devDependencies": {
-    "@sanity/pkg-utils": "^13.0.16",
-    "@sanity/plugin-kit": "^10.1.0",
+    "@sanity/pkg-utils": "^14.3.8",
+    "@sanity/plugin-kit": "^12.3.0",
     "@types/react": "^19.3.0",
-    "oxfmt": "^0.73.0",
-    "oxlint": "^1.90.0",
-    "oxlint-tsgolint": "^7.0.2005",
+    "oxfmt": "^0.84.0",
+    "oxlint": "^1.100.0",
+    "oxlint-tsgolint": "^7.1.2000",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
-    "sanity": "^6.21.0",
-    "styled-components": "^6.6.0",
+    "sanity": "^7.1.0",
+    "styled-components": "^6.7.0",
     "typescript": "^6.0.3"
   },
   "peerDependencies": {
-    "react": "^18 || ^19",
-    "sanity": "^5 || ^6.0.0-0"
+    "react": "^19.2.2",
+    "sanity": "^6.27.0 || ^7.0.0"
   },
   "browserslist": "extends @sanity/browserslist-config",
   "engines": {
-    "node": ">=20.19 <22 || >=22.12"
+    "node": ">=22.12"
   },
   "repository": {
     "type": "git",
